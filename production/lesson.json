@@ -1,0 +1,159 @@
+{
+  "slug": "skin-glands",
+  "title": "Skin accessories",
+  "sub": "Hair, glands and nails",
+  "scenes": [
+    [
+      "Inside a hair follicle",
+      "Inside a hair follicle",
+      [
+        "Run a finger over the back of your hand. The hair you feel is only the exposed shaft.",
+        "Follow the root into a tube of epithelium called a follicle.",
+        "At its base, the bulb surrounds a connective tissue papilla with small blood vessels.",
+        "Living matrix cells divide here. Their descendants fill with keratin as they move upward."
+      ]
+    ],
+    [
+      "Growth and shedding",
+      "Growth and shedding",
+      [
+        "Watch the lower follicle lengthen during anagen, the active growth phase.",
+        "During catagen, growth slows and the lower follicle regresses. Telogen is a resting phase.",
+        "The old hair can shed as a new cycle begins. Neighboring follicles usually cycle at different times.",
+        "In pattern hair loss, affected follicles can produce progressively finer hairs."
+      ]
+    ],
+    [
+      "Goose bumps",
+      "Goose bumps",
+      [
+        "Why does cold air make tiny bumps appear around hairs?",
+        "An arrector pili muscle connects the follicle to the upper dermis.",
+        "When this smooth muscle shortens, it pulls the hair more upright and puckers the surface.",
+        "In humans, this response provides little insulation compared with a thick coat of fur."
+      ]
+    ],
+    [
+      "Sebaceous glands",
+      "Sebaceous glands",
+      [
+        "Find the cluster of lobules beside the follicle. This sebaceous gland produces an oily mixture called sebum.",
+        "Its cells accumulate lipids and break apart, releasing their contents. This is holocrine secretion.",
+        "Follow the oil into the follicle and up toward the surface.",
+        "Sebum helps lubricate the hair and skin."
+      ]
+    ],
+    [
+      "A blocked follicle",
+      "A blocked follicle",
+      [
+        "What happens if shed cells and sebum collect at the opening?",
+        "A plug can form, creating a comedo. Material collects below it.",
+        "Inflammation can develop around the follicle, producing a tender bump.",
+        "This helps explain why acne often affects areas rich in sebaceous glands."
+      ]
+    ],
+    [
+      "Eccrine sweat glands",
+      "Eccrine sweat glands",
+      [
+        "Compare the oil gland with this tightly coiled tube.",
+        "An eccrine duct opens directly onto the surface, including on palms and soles where there are no hairs.",
+        "Watery sweat can evaporate and carry heat away.",
+        "Reduced sweating over a large area can limit cooling during exercise."
+      ]
+    ],
+    [
+      "Apocrine sweat glands",
+      "Apocrine sweat glands",
+      [
+        "In the armpit, a different kind of sweat gland typically drains into a hair follicle.",
+        "Apocrine glands become active around puberty and can respond to emotional stress.",
+        "Skin bacteria break down components of the secretion and produce compounds that contribute to odor.",
+        "Trace the outlet to distinguish this gland from an eccrine gland."
+      ]
+    ],
+    [
+      "A nail in profile",
+      "A nail in profile",
+      [
+        "Turn a fingertip sideways. The hard nail plate rests on the nail bed and protects the end of the digit.",
+        "Find the proximal nail fold, where skin overlaps the root.",
+        "Under that fold, cells in the nail matrix produce most of the plate.",
+        "In the developing nail at the right, look for the matrix near the base and the bed beneath the plate."
+      ]
+    ],
+    [
+      "Following nail growth",
+      "Following nail growth",
+      [
+        "New keratinized material pushes the plate toward the fingertip.",
+        "The pale crescent, or lunula, shows part of the matrix in some nails.",
+        "The plate provides support when you pinch a small object. Its free edge can be trimmed without cutting living tissue.",
+        "The sensitive tissue underneath has a very different blood and nerve supply."
+      ]
+    ],
+    [
+      "A record of interrupted growth",
+      "A record of interrupted growth",
+      [
+        "Suppose an illness temporarily slows cell division in the nail matrix.",
+        "A transverse groove can form in the plate. Watch it move away from the proximal fold as growth resumes.",
+        "Its movement tells us that the defect travels with the plate.",
+        "Hair and nails share a principle. Living matrix cells supply a durable product made of keratin."
+      ]
+    ]
+  ],
+  "experiments": [
+    "Less time in the growing phase means less shaft is produced before the follicle rests. The hair reaches a shorter length.",
+    "Sebum and shed cells can build up beneath the plug. The follicle can expand and the surrounding tissue may become inflamed.",
+    "Eccrine glands send sweat directly to surface pores. Their ducts do not require a hair follicle.",
+    "A brief change in matrix activity can leave a thin region in the forming plate. New material pushes that region outward as the nail grows."
+  ],
+  "problems": [
+    [
+      "A shorter growth phase",
+      "How would a shorter active phase affect hair length if growth rate stayed the same?",
+      1
+    ],
+    [
+      "A blocked outlet",
+      "What if oil production continues behind a follicular plug?",
+      4
+    ],
+    [
+      "A sweaty palm",
+      "How does a hairless palm release sweat?",
+      5
+    ],
+    [
+      "A moving groove",
+      "A groove moves toward the fingertip over several weeks. Where did it likely begin?",
+      9
+    ]
+  ],
+  "keys": [
+    "follicle",
+    "cycle",
+    "goose",
+    "oil",
+    "acne",
+    "sweat",
+    "apocrine",
+    "nail",
+    "grow",
+    "groove"
+  ],
+  "pics": [
+    5,
+    0,
+    3,
+    4,
+    2,
+    6,
+    4,
+    8,
+    9,
+    8
+  ]
+}
